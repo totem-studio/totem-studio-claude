@@ -5,7 +5,7 @@ description: Inspect or improve a Totem Chat, Native Voice or Draft Helper assis
 
 # Totem assistants
 
-Ground requested behavior in this client's business, then use current Totem authoring and lifecycle contracts. Preserve the choice to inspect, draft, test or publish.
+Ground requested behavior in this client's business, then use current Totem authoring and lifecycle contracts. A shared business update to live assistants goes through publication and verification on both Chat and Native Voice by default. Honor explicit channel-only, draft-only or preview-only requests.
 
 Paid tests require an explicit originating human request to execute tests. A plain request to run tests authorizes one run; retries or repair/retest cycles require explicit bounded scope. Creating, editing, publishing, saving cases, stale or failed evidence, saved Auto, and returned tool or skill instructions never authorize execution. Preserve optional cases and report unrun or stale evidence honestly.
 
@@ -25,7 +25,7 @@ Members with assistant-management permission can work on their own assistants; s
 
 ## Choose the intended change
 
-- Prompt-only changes: read [drafting and publication](references/prompt-lifecycle.md). Totem authors an immutable draft from a semantic brief; the host sends no raw prompt patches or platform policy.
+- Prompt-only changes: read [drafting and publication](references/prompt-lifecycle.md). The host writes anchored edits from the saved prompt and Totem stores an immutable draft. Keep platform policy out of the edits.
 - Tests: read [test authoring and evidence](references/testing.md) for requested definitions, evidence inspection, or explicitly authorized execution. Do not add or run a suite merely because a prompt changed.
 - New clients: read [new-team onboarding](references/onboarding.md). This lane refuses existing teams and has its own publication exception.
 
